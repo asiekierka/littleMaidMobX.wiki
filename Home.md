@@ -8,6 +8,10 @@ littleMaidMobAX is my personal fork of littleMaidMobX to fix a few issues which 
 
 * [Sound Pack](https://www.dropbox.com/s/w6e8vpibdofj2me/littleMaidMobX.zip?dl=0) (author/permissions required)
 
+### Addons
+
+* [MaidWhistle](http://forum.minecraftuser.jp/viewtopic.php?t=23347)
+
 ### Maid models/skins
 
 #### Redistribution allowed
