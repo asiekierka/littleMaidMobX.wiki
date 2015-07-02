@@ -34,9 +34,11 @@ littleMaidMobAX is my personal fork of littleMaidMobX to fix a few issues which 
 
 * [3M v1a](http://forum.minecraftuser.jp/viewtopic.php?p=179900#p179900) by moyu
 * [GallForce](http://forum.minecraftuser.jp/viewtopic.php?p=233500#p233500)
+* [LittleFORCES v5a](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&p=80260#p80260) by moyu
 * [LittleTalker v1](http://forum.minecraftuser.jp/viewtopic.php?p=215788#p215788) by moyu
 * [LittleVocal v2 TEST](http://forum.minecraftuser.jp/viewtopic.php?p=149199#p149199) by moyu
 * [Maburaho (まぶらほ)](http://forum.minecraftuser.jp/viewtopic.php?p=195308#p195308) by moyu
+* [SA v1.3a](http://forum.minecraftuser.jp/viewtopic.php?p=82189#p82189) by moyu
 * [VOICEROID v6a](http://forum.minecraftuser.jp/viewtopic.php?p=203771#p203771) by moyu
 * [東本願早苗](http://forum.minecraftuser.jp/viewtopic.php?p=198713#p198713) by miso501
 
