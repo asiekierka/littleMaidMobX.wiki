@@ -57,6 +57,7 @@ Could someone who knows Japanese please categorize them?
 * [Nichijou v2](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&start=1340#p29326) by gesenikki
 * [Ragnarok Online](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&start=460#p9713) by hag
 * [Rozen Maiden](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&start=760#p15837) by kawasemi
+* [SR2 Modified](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&start=1960#p46837) by OIGAMI
 * [SweetSweetsMaid&FreshFruitsMaid](http://forum.minecraftuser.jp/viewtopic.php?p=200415#p200415) by aosta
 * [ToHoSkinPack 1.2BETA](http://forum.minecraftuser.jp/viewtopic.php?p=178761#p178761) by aosta
 * [Touhou Fairy Maids](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&start=1200#p26272) by aster002
