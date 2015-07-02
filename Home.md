@@ -16,6 +16,8 @@ littleMaidMobAX is my personal fork of littleMaidMobX to fix a few issues which 
 
 ### Maid models/skins
 
+(TODO: Check all models/skins for compatibility. Until this message disappears, YMMV, though most - if not all - of these should work.) 
+
 #### Redistribution allowed
 
 * [ModchuLib/MultiModelSet](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=2073) (download ModchuLib, デフォルトモデルパック (MultiModelSet_Default) and モデルパック (MultiModelSet), the two below are vanilla Passive and Enemy sets)
