@@ -28,6 +28,7 @@ littleMaidMobAX is my personal fork of littleMaidMobX to fix a few issues which 
 * [Cevio](http://forum.minecraftuser.jp/viewtopic.php?p=135808#p135808) by [sketlover](http://twitter.com/sketlover)
 * [Girls und Panzer](http://forum.minecraftuser.jp/viewtopic.php?p=201783#p201783) by [sketlover](http://twitter.com/sketlover)
 * [Hoihoi-San (?)](http://forum.minecraftuser.jp/viewtopic.php?p=48277#p48277) by agari (non-commercial)
+* [JR Maid](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&start=3280#p114134) by [sketlover](http://twitter.com/sketlover)
 * [K-ON! (9 girls)](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&start=480#p9852) by 吉田平八郎 (non-commercial)
 * [littleMaidMob-expressive](http://forum.minecraftuser.jp/viewtopic.php?p=180485#p180485) (modification forbidden)
 * ["Mystical Breeze" (?)](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&start=360#p7454) by hiro35
@@ -66,6 +67,8 @@ Could someone who knows Japanese please categorize them?
 * [Black Rock Shooter](http://forum.minecraftuser.jp/viewtopic.php?p=27502#p27502) by Aky
 * [Chaos;HEAD](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&p=34405#p34405) by conatsu
 * [ChrnoCrusade](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&start=3140#p106253) by YukuriNeko
+* [DefaultYN](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&start=3140#p105691) by YukuriNeko
+* [DefaultYN (changed clothes)](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&start=3160#p106745) by YukuriNeko
 * [End of Eternity](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&start=1780#p41943) by conatsu
 * [Etrian Odyssey (世界樹の迷宮)](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&p=34155#p34155) by conatsu
 * [Galaxy Angel](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&p=34405#p34405) by conatsu
@@ -98,7 +101,7 @@ Could someone who knows Japanese please categorize them?
 * [Strike Witches](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&start=1880#p44356) by conatsu
 * [Surumeika](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&p=43109#p43109) by conatsu
 * [THE ID@LMASTER CINDERELLA GIRLS](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&p=35240#p35240) by conatsu
-* [THE ID@LMASTER Dearly Stars](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&start=1380#p307790 by conatsu
+* [THE ID@LMASTER Dearly Stars](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&start=1380#p307790) by conatsu
 * [THE ID@LMASTER LIVE in SLOT!](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&start=1700#p39289) by conatsu
 * [Upotte!!](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&p=43109#p43109) by conatsu
 * [VOICEROID v6a](http://forum.minecraftuser.jp/viewtopic.php?p=203771#p203771) by moyu
