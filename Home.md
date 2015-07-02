@@ -10,7 +10,9 @@ littleMaidMobAX is my personal fork of littleMaidMobX to fix a few issues which 
 
 ### Addons
 
+* [GVCGuns](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=16265) (maids can use guns)
 * [MaidWhistle](http://forum.minecraftuser.jp/viewtopic.php?t=23347)
+* [MCHeli](http://forum.minecraftuser.jp/viewtopic.php?t=14837) (maids can be passengers)
 
 ### Maid models/skins
 
@@ -19,13 +21,16 @@ littleMaidMobAX is my personal fork of littleMaidMobX to fix a few issues which 
 * [ModchuLib/MultiModelSet](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=2073) (download ModchuLib, デフォルトモデルパック (MultiModelSet_Default) and モデルパック (MultiModelSet), the two below are vanilla Passive and Enemy sets)
 * [Vom's "Beverly" model set](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=23347&start=180#p211546)
     * [The iD@LMASTER Skins](http://forum.minecraftuser.jp/viewtopic.php?p=134501#p134501) by .ioa (same as LMM)
+* [Cevio](http://forum.minecraftuser.jp/viewtopic.php?p=135808#p135808) by [sketlover](http://twitter.com/sketlover)
+* [Girls und Panzer](http://forum.minecraftuser.jp/viewtopic.php?p=201783#p201783) by [sketlover](http://twitter.com/sketlover)
 * [littleMaidMob-expressive](http://forum.minecraftuser.jp/viewtopic.php?p=180485#p180485) (modification forbidden)
 * [Seekers v0.6](http://forum.minecraftuser.jp/viewtopic.php?p=192053#p192053) by Ci_ren (CC BY-NC-ND 2.1)
+* [Seitokai Yakuindomo (生徒会役員共)](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&start=3240#p111810) by [sketlover](http://twitter.com/sketlover)
+* [SketDance](http://forum.minecraftuser.jp/viewtopic.php?p=115439#p115439) by [sketlover](http://twitter.com/sketlover)
+* [這いよれ！ニャル子さん](http://forum.minecraftuser.jp/viewtopic.php?p=109105#p109105) by [sketlover](http://twitter.com/sketlover)
 
 #### Unknown
 
-* [Cevio](http://forum.minecraftuser.jp/viewtopic.php?p=135808#p135808) by [sketlover](http://twitter.com/sketlover)
-* [SketDance](http://forum.minecraftuser.jp/viewtopic.php?p=115439#p115439) by [sketlover](http://twitter.com/sketlover)
 * [SweetSweetsMaid&FreshFruitsMaid](http://forum.minecraftuser.jp/viewtopic.php?p=200415#p200415) by aosta
 * [ToHoSkinPack 1.2BETA](http://forum.minecraftuser.jp/viewtopic.php?p=178761#p178761) by aosta
 * **(Vom's)** [伝統的な日本](https://www.dropbox.com/s/l4vd6i0awgbqvjq/littleMaidMob-Chloe2-edit.zip) ([screenshot](http://i.imgur.com/OMOho1Y.png)) (author required!)
@@ -45,3 +50,4 @@ littleMaidMobAX is my personal fork of littleMaidMobX to fix a few issues which 
 ### Misc.
 
 * [LittleMaidMob papercraft!?](http://forum.minecraftuser.jp/viewtopic.php?p=120334#p120334) by ryomaco_S14
+* [sketlover's permission confirmation if you need it for your pack](https://twitter.com/sketlover/status/616616655938912257) - for the rest, you're generally going to take out Bing Translate
