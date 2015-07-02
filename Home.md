@@ -27,6 +27,7 @@ littleMaidMobAX is my personal fork of littleMaidMobX to fix a few issues which 
 * [Black Clothes](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&start=1980#p47197) by agari (non-commercial)
 * [Cevio](http://forum.minecraftuser.jp/viewtopic.php?p=135808#p135808) by [sketlover](http://twitter.com/sketlover)
 * [Girls und Panzer](http://forum.minecraftuser.jp/viewtopic.php?p=201783#p201783) by [sketlover](http://twitter.com/sketlover)
+* [Hashibami's Skin Collection (about 8 packs!)](http://hashibami.nobody.jp/#modtex) (credit, non-commercial)
 * [Hoihoi-San (?)](http://forum.minecraftuser.jp/viewtopic.php?p=48277#p48277) by agari (non-commercial)
 * [JR Maid](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&start=3280#p114134) by [sketlover](http://twitter.com/sketlover)
 * [K-ON! (9 girls)](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&start=480#p9852) by 吉田平八郎 (non-commercial)
@@ -44,9 +45,15 @@ littleMaidMobAX is my personal fork of littleMaidMobX to fix a few issues which 
 
 Could someone who knows Japanese please categorize them?
 
+* [Additional Skin Armour](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&start=180#p38900) by WIND
+* [Clothing](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&start=760#p15836) by kawasemi
+* [Crihara & Enda (Creeper & Enderman)](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&start=440#p9020) by Aky
 * [Fate~Stay Servant](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&start=1120#p23862) by agari
 * [Gunslinger Girl](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&start=760#p15837) by kawasemi
+* [Kimono SR2 v1a](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&start=760#p15840) by kawasemi
+* [Kimono v3](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&start=760#p15840) by kawasemi
 * [K-ON! (5 girls)](http://forum.minecraftuser.jp/viewtopic.php?p=2569#p2569) by Toshio
+* [LittleButlers](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&start=320#p6838) by megururu
 * [Nichijou v2](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&start=1340#p29326) by gesenikki
 * [Ragnarok Online](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&start=460#p9713) by hag
 * [Rozen Maiden](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&start=760#p15837) by kawasemi
@@ -67,6 +74,7 @@ Could someone who knows Japanese please categorize them?
 * [Black Rock Shooter](http://forum.minecraftuser.jp/viewtopic.php?p=27502#p27502) by Aky
 * [Chaos;HEAD](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&p=34405#p34405) by conatsu
 * [ChrnoCrusade](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&start=3140#p106253) by YukuriNeko
+* [Default Armours](http://forum.minecraftuser.jp/viewtopic.php?p=15714#p15714) by moyu
 * [DefaultYN](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&start=3140#p105691) by YukuriNeko
 * [DefaultYN (changed clothes)](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&start=3160#p106745) by YukuriNeko
 * [End of Eternity](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&start=1780#p41943) by conatsu
