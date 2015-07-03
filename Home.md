@@ -39,7 +39,7 @@ littleMaidMobAX is my personal fork of littleMaidMobX to fix a few issues which 
 * [Seitokai Yakuindomo (生徒会役員共)](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&start=3240#p111810) by [sketlover](http://twitter.com/sketlover)
 * [SketDance](http://forum.minecraftuser.jp/viewtopic.php?p=115439#p115439) by [sketlover](http://twitter.com/sketlover)
 * [The ID@LMASTER 2](http://forum.minecraftuser.jp/viewtopic.php?p=2668#p2668) by Corgi
-* [Touhou Costumes](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&start=680#p13167) by baru? (refer to Touhou fanwork license)
+* [Touhou Costumes](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&start=680#p13167) by baru? (refer to Touhou fanwork license) (**broken at the moment**)
 * [這いよれ！ニャル子さん](http://forum.minecraftuser.jp/viewtopic.php?p=109105#p109105) by [sketlover](http://twitter.com/sketlover)
 
 #### Unknown
