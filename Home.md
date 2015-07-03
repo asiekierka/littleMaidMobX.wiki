@@ -6,7 +6,8 @@ littleMaidMobAX is my personal fork of littleMaidMobX to fix a few issues which 
 
 ### Important!
 
-* [Sound Pack](https://www.dropbox.com/s/w6e8vpibdofj2me/littleMaidMobX.zip?dl=0) (author/permissions required)
+* **[Download LittleMaidMobAX](https://github.com/asiekierka/littleMaidMobX/releases)**
+* [Sound Pack from MCF](https://www.dropbox.com/s/w6e8vpibdofj2me/littleMaidMobX.zip?dl=0) (author/permissions required)
 
 ### Addons
 
