@@ -31,7 +31,7 @@ littleMaidMobAX is my personal fork of littleMaidMobX to fix a few issues which 
 * [Hashibami's Skin Collection (about 8 packs!)](http://hashibami.nobody.jp/#modtex) (credit, non-commercial)
 * [Hoihoi-San (?)](http://forum.minecraftuser.jp/viewtopic.php?p=48277#p48277) by agari (non-commercial)
 * [JR Maid](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&start=3280#p114134) by [sketlover](http://twitter.com/sketlover)
-* [K-ON! (9 girls)](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&start=480#p9852) by 吉田平八郎 (non-commercial)
+* [K-ON! (9 girls)](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&start=480#p9852) by 吉田平八郎 (non-commercial) ([patched version - works with LMMAX/NX](http://asie.pl/littleMaidMob-Keion_8.zip))
 * [littleMaidMob-expressive](http://forum.minecraftuser.jp/viewtopic.php?p=180485#p180485) (modification forbidden)
 * ["Mystical Breeze" (?)](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&start=360#p7454) by hiro35
 * [Saber for SA model](http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&p=44884#p44837) by agari (non-commercial)
